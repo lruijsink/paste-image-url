@@ -1,0 +1,22 @@
+{
+  "name": "paste-image-url",
+  "version": "0.1.0",
+  "description": "Convert image URLs in pasted text to Markdown image syntax.",
+  "author": "Luc",
+  "license": "MIT",
+  "main": "main.js",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "node esbuild.config.mjs production",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test tests/*.test.ts"
+  },
+  "devDependencies": {
+    "@codemirror/commands": "^6.11.2",
+    "@types/node": "^20.0.0",
+    "esbuild": "^0.21.0",
+    "obsidian": "^1.6.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.4.0"
+  }
+}
