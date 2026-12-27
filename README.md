@@ -4,7 +4,7 @@ Automatically converts pasted image URLs into Markdown images.
 
 ## Install
 
-Marketplace installation: _Coming soon_.
+[Install from the Obsidian Community directory](https://community.obsidian.md/plugins/paste-image-url).
 
 ## Features
 
