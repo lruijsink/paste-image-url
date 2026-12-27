@@ -1,6 +1,6 @@
 {
   "name": "paste-image-url",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Convert image URLs in pasted text to Markdown image syntax.",
   "author": "Luc",
   "license": "MIT",
@@ -18,5 +18,9 @@
     "obsidian": "^1.6.0",
     "tsx": "^4.0.0",
     "typescript": "^5.4.0"
+  },
+  "dependencies": {
+    "@codemirror/state": "6.7.6",
+    "@codemirror/view": "6.43.13"
   }
 }

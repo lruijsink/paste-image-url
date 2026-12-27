@@ -1,7 +1,7 @@
 {
   "id": "paste-image-url",
   "name": "Paste Image URL",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "minAppVersion": "1.1.0",
   "description": "Converts image URLs in pasted text to working Markdown images.",
   "author": "Luc",

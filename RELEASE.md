@@ -1,11 +1,13 @@
-# Release 0.1.0
+# Release 0.1.1
 
-The local archive is `paste-image-url-0.1.0.zip`. No remote repository, GitHub release, tag, or marketplace submission has been created.
+The local archive is `paste-image-url-0.1.1.zip`.
 
-Before publishing, complete these steps yourself:
+The repository is pushed to GitHub. `.github/workflows/release.yml` builds and attests `main.js` and `manifest.json` when a tag is pushed, then creates a draft GitHub release.
 
-- Push this repository to a public GitHub repository.
-- Keep `README.md`, `LICENSE`, `manifest.json`, and `versions.json` on the default branch.
-- Create a git tag named `0.1.0`, matching `manifest.json`.
-- Create a GitHub release with `main.js` and `manifest.json` as separate assets.
-- Submit the repository through Obsidian Community Plugins.
+Before publishing an update, complete these steps yourself:
+
+- Commit and push the workflow and dependency changes.
+- In GitHub **Settings → Actions → General → Workflow permissions**, select **Read and write permissions** if needed.
+- Create an annotated git tag matching `manifest.json` and push it.
+- Wait for the workflow, add release notes, and publish the draft release.
+- Submit or update the repository through Obsidian Community Plugins.
